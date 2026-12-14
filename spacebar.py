@@ -15,6 +15,10 @@ app = App(token=BOT_TOKEN)
 
 KEYWORDS = [
     "south korea",
+    "seoul",
+    "spacebar",
+    "lockin",
+    "coming"
 ]
 
 @app.event("message")
